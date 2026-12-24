@@ -19,7 +19,7 @@
     return `<header class="site-header"><a class="wordmark" href="#/home" aria-label="${esc(D.name)} home"><span class="wordmark-mark">SH</span><span>${esc(D.name)}<small>Geography · Research · Place · People</small></span></a>${nav()}</header>`;
   }
   function footer() {
-    return `<footer class="site-footer"><a href="#/home">↑ Back to home</a><span>${esc(D.name)} · ${esc(D.location)}</span></footer>`;
+    return `<footer class="site-footer"><a href="#/home">↑ Back to home</a></footer>`;
   }
   function block(title, body, kicker='') {
     return `<section class="content-section">${kicker?`<p class="eyebrow">${kicker}</p>`:''}<h1>${title}</h1>${body}</section>`;
