@@ -375,121 +375,82 @@ window.PROFILE = {
       title: "Air Pollution and Environmental Inequality in New York",
       category: "Environmental Statistics",
       preview: {
-        src: "public/assets/research/ny-pm25/map_pm25.png",
-        alt: "Original statewide map of modeled ambient PM2.5 concentration by New York census tract in 2020."
+        src: "public/assets/research/ny-air/moran.png",
+        alt: "Global Moran’s I for regression errors across three New York cities and three outcomes."
       },
       details: {
-        kicker: "ENVIRONMENTAL STATISTICS · SPATIAL ECONOMETRICS · PROVISIONAL RESEARCH",
-        studyPeriod: "2020 PM2.5 · ACS 2018–2022",
-        studyArea: "New York State · 5,208 retained census tracts",
-        academicContext: "Provisional course research",
-        overview: "This project examines how modeled fine-particle concentrations relate to income and racial composition across New York State—and how those patterns differ between statewide models and neighborhood clusters.",
-        background: "Statewide averages can hide local patterns in environmental inequality. This study combines regression, spatial-dependence diagnostics, spatial regression alternatives, and bivariate Local Moran’s I to compare statewide associations with neighboring-context patterns. The analysis uses a 2020 ambient PM2.5 indicator, 2018–2022 American Community Survey characteristics, and 2020 census tract geography. It is cross-sectional and exploratory, rather than a time-series or causal design.",
+        kicker: "ENVIRONMENTAL STATISTICS · SPATIAL REGRESSION",
+        report: "public/docs/writing/Final%20Report.pdf",
+        studyPeriod: "2018–2022 ACS · 2020 pollution · 2023 asthma",
+        studyArea: "New York City, Buffalo and Rochester",
+        academicContext: "Final research paper",
+        overview: "Across 2,415 census tracts, the link between air pollution and adult asthma varied by city. After accounting for spatial dependence, asthma prevalence was positively associated with fine particulate matter in New York City and nitrogen dioxide in Buffalo. Neither association was statistically significant in Rochester.",
+        background: "Nearby neighborhoods often share roads, industrial sites and other sources of pollution. When a regression misses these shared conditions, its errors can cluster on the map. I compared two regression approaches in each city to see how accounting for that clustering changed the findings.",
         questions: [
-          "How are tract-level modeled PM2.5 concentrations associated with income and racial composition statewide, after adjusting for included tract characteristics?",
-          "Where do high focal-tract PM2.5 concentrations occur alongside lower-income or higher-POC neighboring contexts?"
+          "How did fine particulate matter (PM₂.₅) and nitrogen dioxide (NO₂) vary with racial composition and median household income within each city?",
+          "How was each pollutant associated with adult asthma prevalence after accounting for the other pollutant?",
+          "How did accounting for spatial dependence change model fit and the estimated associations?"
         ],
         data: [
-          "2020 annual ambient PM2.5 indicator distributed through EPA EJScreen 2024",
-          "ACS 2018–2022 socioeconomic characteristics: median household income, people-of-color percentage, older-housing share, and population density",
-          "2020 U.S. census tract geometries",
-          "Queen-contiguity spatial weights matrix for neighborhood analyses"
+          "EPA EJScreen 2.3 provided modeled annual concentrations of PM₂.₅ (µg/m³) and NO₂ (ppb) for 2020.",
+          "The 2018–2022 American Community Survey provided median household income and population by race. I measured income in $1,000 units and calculated the non-White share as the percentage of residents outside the White-alone category.",
+          "CDC PLACES provided modeled estimates of adult asthma prevalence for 2023."
         ],
-        methodsHeading: "From tract-level associations to neighboring contexts",
+        methodsHeading: "Three regression questions in each city",
         methods: [
-          { title: "Build the analytical sample", body: "Align tract identifiers and modeled variables to establish a final analytical sample of 5,208 tracts. The supplied project account attributes the 203 exclusions from the initial 5,411-tract input to missing spatial or socioeconomic attributes." },
-          { title: "Fit nested and joint OLS models", body: "Compare income-only, racial-composition-only, and jointly adjusted regressions, with population density and older-housing share as controls. Report HC3 heteroskedasticity-consistent uncertainty." },
-          { title: "Diagnose spatial dependence", body: "Construct Queen-contiguity neighbors, calculate Global Moran’s I and residual diagnostics, and estimate spatial autoregressive lag (SAR) and spatial error (SEM) alternatives." },
-          { title: "Locate neighboring-context patterns", body: "Run two bivariate Local Moran’s I tests: focal-tract PM2.5 versus neighboring median income, and focal-tract PM2.5 versus neighboring POC percentage. Use 999 permutations and Benjamini–Hochberg false-discovery-rate correction." },
-          { title: "Compare overlaps carefully", body: "Identify the strict intersection of tracts meeting both BH-FDR-corrected neighboring-context classifications. Separately examine same-tract quartile overlaps; those are descriptive and are not significance-tested LISA clusters." }
+          { title: "Define neighboring tracts", body: "I treated tracts that share an edge or corner as neighbors using first-order Queen contiguity. I built a separate row-standardized spatial weights matrix for each city." },
+          { title: "Fit baseline regressions", body: "I used ordinary least squares (OLS) to model each pollutant as a function of racial composition and income. A third model related adult asthma prevalence to both pollutants. Variance inflation factors showed no severe multicollinearity." },
+          { title: "Check for spatial clustering", body: "Global Moran’s I showed significant positive spatial autocorrelation in the residuals of all nine OLS models. I refit each specification as a spatial error model (SEM) to account for correlation between neighboring errors." },
+          { title: "Compare the estimates", body: "I compared coefficients, confidence intervals and p-values, then used Akaike’s information criterion (AIC) to compare model fit for each city and outcome. I checked the remaining spatial pattern using Moran’s I on the SEM innovations." }
         ],
-        tools: "R and spatial statistics; OLS with HC3 uncertainty; Global Moran’s I; SAR and SEM; Queen contiguity; bivariate Local Moran’s I; and Benjamini–Hochberg false-discovery-rate correction.",
+        tools: "R and RStudio",
         summaryMetrics: [
-          { label: "Retained census tracts", value: "5,208" },
-          { label: "Mean tract PM2.5", value: "7.447 µg/m³", note: "Unweighted tract mean" },
-          { label: "Global Moran’s I · PM2.5", value: "0.9945" }
+          { label: "New York City census tracts", value: "2,242" },
+          { label: "Buffalo census tracts", value: "91" },
+          { label: "Rochester census tracts", value: "82" }
         ],
-        findingsHeading: "Statewide associations and local contexts",
+        findingsHeading: "What changed after accounting for geography",
         findings: [
-          { label: "STATEWIDE · CONDITIONAL ASSOCIATION", title: "Higher income, slightly higher PM2.5 in joint OLS", note: "The joint OLS coefficient was +0.04284 µg/m³ per $10,000 higher median household income, holding included tract characteristics constant. The estimate does not resolve strong spatial autocorrelation." },
-          { label: "RACIAL COMPOSITION · JOINT OLS", title: "+0.07942 µg/m³ per 10 percentage points POC", note: "This is the reported joint OLS coefficient for people-of-color share, conditional on the included variables. It is an association, not a causal effect." },
-          { label: "SPATIAL DEPENDENCE", title: "OLS residual structure remains strong", note: "Joint OLS R² was 0.5041, while residual Moran’s I remained 0.8695. HC3 standard errors do not correct for spatial dependence." }
+          { label: "RACIAL COMPOSITION", title: "Rochester stood out", note: "Only in Rochester did the spatial models show small, statistically significant positive associations between the non-White population share and both PM₂.₅ (p = 0.044) and NO₂ (p = 0.040), holding income constant." },
+          { label: "HOUSEHOLD INCOME", title: "The income pattern weakened", note: "OLS linked higher income to lower PM₂.₅ in New York City and higher PM₂.₅ in Buffalo. In the spatial models, income had no statistically significant association with either pollutant in any city." },
+          { label: "ADULT ASTHMA", title: "The pollutant varied by city", note: "The positive PM₂.₅ association in New York City and the positive NO₂ association in Buffalo persisted in both models. In Rochester, the PM₂.₅ association lost statistical significance in the spatial model." }
         ],
         modelFigure: {
-          src: "public/assets/research/ny-pm25/income_poc_joint_coefficient_comparison.png",
-          alt: "Original comparison of OLS, SAR, and SEM conditional coefficients for income and people-of-color percentage, with uncertainty intervals.",
-          caption: "Archived Stage 6 comparison figure. SAR structural coefficients differ from SAR total impacts, and SEM fitting was unstable. Select the figure to open it full size."
+          src: "public/assets/research/ny-air/moran.png",
+          alt: "Moran’s I moved closer to zero in all nine spatial error models. The largest remaining value was 0.235 for NO₂ in Rochester.",
+          caption: "Figure 4 from the final paper. Brown bars show spatial clustering in OLS residuals and blue bars show clustering in SEM innovations. In New York City’s PM₂.₅ model, Moran’s I fell from 0.986 to 0.042."
         },
-        resultsTables: [
-          {
-            title: "Comparing the reported estimates",
-            caption: "Difference in modeled PM2.5 concentration (µg/m³) for the specified predictor increment.",
-            headers: ["Model / estimate", "+$10,000 income", "+10 pp POC", "Interpretation"],
-            rows: [
-              ["Joint OLS coefficient", "+0.04284", "+0.07942", "HC3 uncertainty; spatial autocorrelation remains"],
-              ["SAR direct impact", "+0.00747", "+0.01247", "Within-tract model impact"],
-              ["SAR indirect impact", "+0.03737", "+0.06241", "Model-implied spatial feedback"],
-              ["SAR total impact", "+0.04484", "+0.07488", "Direct plus indirect; conditional on SAR"],
-              ["SEM coefficient (unstable)", "+0.00015", "+0.00049", "Non-significant; convergence warning"]
-            ],
-            footnote: "pp means percentage points. OLS and SEM coefficients and SAR impacts are different estimands. These estimates describe associations, not causal effects. The SEM fit did not converge reliably."
-          }
-        ],
-        mapExplorer: [
-          { label: "PM2.5", src: "public/assets/research/ny-pm25/map_pm25.png", alt: "Original map of tract-level modeled ambient PM2.5 in New York State, 2020.", caption: "PM2.5 concentration · modeled annual average, 2020 (µg/m³)" },
-          { label: "Median income", src: "public/assets/research/ny-pm25/map_median_income.png", alt: "Original map of census tract median household income across New York State.", caption: "Median household income · ACS 2018–2022 (US dollars)" },
-          { label: "Racial composition", src: "public/assets/research/ny-pm25/map_pct_poc.png", alt: "Original map of people-of-color share in New York State census tracts.", caption: "People of color · share of tract population (%)" },
-          { label: "Population density", src: "public/assets/research/ny-pm25/map_pop_density.png", alt: "Original map of tract population density across New York State.", caption: "Population density · persons per square kilometer" }
-        ],
-        mapsHeading: "Unadjusted local-cluster maps",
-        mapsIntro: "These original p < .005 bivariate local-cluster maps are shown alongside the separately BH-FDR-adjusted results below. They are exploratory and depend on the spatial weights and significance procedure.",
-        maps: [
-          { src: "public/assets/research/ny-pm25/map_income_cluster_p005.png", title: "PM2.5 and neighboring income · unadjusted p < .005", alt: "Bivariate Local Moran map of focal-tract PM2.5 and neighboring income, shown at an unadjusted p < .005 threshold.", caption: "Unadjusted local association; compare with the BH-FDR-adjusted version in the local patterns section." },
-          { src: "public/assets/research/ny-pm25/map_poc_cluster_p005.png", title: "PM2.5 and neighboring POC · unadjusted p < .005", alt: "Bivariate Local Moran map of focal-tract PM2.5 and neighboring people-of-color share, shown at an unadjusted p < .005 threshold.", caption: "Unadjusted local association; compare with the BH-FDR-adjusted version in the local patterns section." }
-        ],
-        localPatterns: {
-          title: "Where high-exposure contexts overlap",
-          intro: "These classifications compare PM2.5 in each focal tract with socioeconomic characteristics of adjacent tracts—not necessarily the same tract or the people living in it.",
-          metrics: [
-            { label: "High PM2.5 · low neighboring income", value: "341", note: "tracts after BH-FDR adjustment" },
-            { label: "High PM2.5 · high neighboring POC", value: "903", note: "tracts after BH-FDR adjustment" },
-            { label: "Both neighboring-context patterns", value: "247", note: "tracts in the intersection" }
+        resultsTables: [{
+          title: "Model fit by city and outcome",
+          caption: "The spatial error model had a lower AIC in all nine comparisons. Compare values within each row because each city and outcome uses a different response or sample.",
+          headers: ["City", "Outcome", "OLS AIC", "SEM AIC"],
+          rows: [
+            ["New York City", "PM₂.₅", "618.5", "−14,160.9"],
+            ["New York City", "NO₂", "11,710.8", "4,291.8"],
+            ["New York City", "Adult asthma", "8,315.9", "4,940.3"],
+            ["Buffalo", "PM₂.₅", "−238.6", "−516.2"],
+            ["Buffalo", "NO₂", "171.9", "92.7"],
+            ["Buffalo", "Adult asthma", "329.1", "275.6"],
+            ["Rochester", "PM₂.₅", "−354.9", "−406.7"],
+            ["Rochester", "NO₂", "260.4", "155.6"],
+            ["Rochester", "Adult asthma", "279.6", "226.8"]
           ],
-          maps: [
-            { src: "public/assets/research/ny-pm25/map_income_cluster_BH.png", title: "PM2.5 × neighboring income", alt: "Bivariate Local Moran map: red High–Low clusters show high focal PM2.5 beside low-income neighbors in New York.", caption: "Red High–Low clusters; BH-FDR adjusted." },
-            { src: "public/assets/research/ny-pm25/map_poc_cluster_BH.png", title: "PM2.5 × neighboring POC", alt: "Bivariate Local Moran map: orange High–High clusters show high focal PM2.5 beside neighbors with higher POC shares.", caption: "Orange High–High clusters; BH-FDR adjusted." }
-          ],
-          interpretation: "The 247-tract overlap is the intersection of two neighbor-based significant classifications. A separate descriptive same-tract quartile analysis found 339 tracts with high PM2.5, low income, and high POC. These are distinct quantities.",
-          isolateNote: "Two tracts with no Queen-contiguous neighbors were excluded from LISA testing (n = 5,206), but retained in the main regression sample.",
-          countyLabel: "Dual-criteria tracts by county",
-          countyIntro: "Choose a county to view the raw number of retained tracts meeting both neighbor-based BH-FDR criteria. Counts are not county rates or estimates of affected people.",
-          counties: [
-            { name: "Bronx", count: 170, base: 337 },
-            { name: "Kings", count: 30, base: 772 },
-            { name: "Erie", count: 17, base: 252 },
-            { name: "New York (Manhattan)", count: 15, base: 299, buttonLabel: "Manhattan" },
-            { name: "Queens", count: 8, base: 676 },
-            { name: "Westchester", count: 7, base: 235 }
-          ]
+          footnote: "Table 6 of the final paper. Lower AIC indicates a better relative fit."
+        }],
+        mapsHeading: "Compare neighborhoods across three cities",
+        mapsIntro: "Choose an indicator to see the corresponding maps from Figures 1–3. Open any map for a larger view.",
+        cityMaps: {
+          cities: [["nyc", "New York City"], ["buffalo", "Buffalo"], ["rochester", "Rochester"]],
+          indicators: [["pm25", "PM₂.₅"], ["no2", "NO₂"], ["composition", "Non-White population share"], ["income", "Median household income"], ["asthma", "Adult asthma prevalence"]]
         },
-        discussionTitle: "Methodological limitations and analytical context",
-        discussion: "This cross-sectional ecological analysis describes spatial associations between modeled ambient PM2.5 and tract-level socioeconomic characteristics. Global Moran’s I for PM2.5 was 0.9945, and joint OLS residual Moran’s I was 0.8695. The SEM fit produced convergence warnings, with λ ≈ 0.9988 near its feasible boundary; its non-significant coefficients do not disprove disparities, but indicate difficulty fitting this strong spatial structure. PM2.5 is modeled for geographic units rather than measured for individuals, and the unweighted tract mean does not represent population-weighted exposure or account for mobility, indoor exposure, or health outcomes. The analysis also compares 2020 pollution with 2018–2022 ACS estimates, and grouping diverse racial and ethnic populations into one people-of-color measure can obscure within-group differences. Local Moran classifications depend on Queen contiguity and the chosen significance procedure. Findings are exploratory and do not establish individual exposure or causal effects.",
+        discussionTitle: "How to interpret the city differences",
+        discussion: "Spatial clustering declined in every model, but some remained. For example, Moran’s I for Rochester’s NO₂ model fell from 0.655 to 0.235. The estimates describe associations across census tracts and cannot establish what caused an individual’s asthma.",
         limitations: [
-          "Strong spatial dependence complicates inference: Global Moran’s I for PM2.5 was 0.9945, and joint OLS residual Moran’s I was 0.8695. HC3 robust standard errors do not correct for spatial dependence.",
-          "The SEM returned convergence warnings with λ ≈ 0.9988 near its feasible boundary. Its non-significant coefficients do not establish that disparities are absent; the fit may struggle to resolve the extreme spatial structure.",
-          "The 5,208-tract sample was aligned from an initial 5,411-tract input. The supplied project account attributes 203 exclusions to missing spatial or socioeconomic attributes; the full raw-source download workflow was not independently reproduced here.",
-          "Ambient PM2.5 is modeled for places, not measured for individuals. The study equally weights tracts and does not incorporate resident population weights, mobility, indoor exposure, or health outcomes. Ecological inference and area-unit effects remain concerns.",
-          "The broad people-of-color percentage aggregates distinct racial and ethnic groups and can obscure intra-group disparities. Income estimates carry ACS uncertainty, and 2020 pollution is compared with 2018–2022 socioeconomic characteristics.",
-          "Bivariate Local Moran tests a focal tract against its neighbors. BH-FDR was applied separately for income and POC; maps are exploratory and sensitive to weights, geography, and significance procedures. Two isolate tracts were not tested."
+          "Modeled pollution estimates can smooth out variation near roads and other local sources. CDC PLACES also estimates asthma prevalence at the community level.",
+          "The pollution, demographic and asthma estimates cover different years. They cannot track individual exposure or changes in health over time.",
+          "The models omit factors such as housing, smoking, population density and proximity to industrial facilities."
         ],
-        conclusion: "This project uses spatial statistics to describe statewide associations and identify local contexts where environmental and socioeconomic patterns overlap. The results offer an exploratory basis for further environmental-justice and regional analysis, but do not establish causality, quantify discrimination, or identify individual exposure.",
-        nextSteps: [
-          "Verify the 203 excluded tracts and original source metadata.",
-          "Test regional trend controls (for example, an NYC versus Upstate indicator) and alternative spatial weights such as K-nearest neighbors or distance bands to investigate SEM convergence.",
-          "Resolve SEM convergence or deprioritize that fit; evaluate remaining SAR spatial autocorrelation.",
-          "Compare unweighted tract means with population-weighted exposure estimates where defensible.",
-          "Develop high-resolution New York City map insets to show dense urban clusters that are difficult to distinguish at statewide scale."
-        ]
+        conclusion: "The three cities showed different patterns of environmental inequality. Higher-resolution pollution data and information on roads and industrial sites could help explain why those patterns differ."
       }
     },
   ],
