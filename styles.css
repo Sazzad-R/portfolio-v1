@@ -23,8 +23,7 @@ body{background:#faf9f6;color:#292b28}a{color:inherit}a:focus-visible{outline-co
 .experience-project{margin-top:1rem;border-top:1px solid #dedbd3}
 .experience-project summary{width:fit-content;padding:.65rem 0;color:#40584a;font-size:.88rem;font-weight:600;cursor:pointer;text-underline-offset:4px}
 .experience-project summary:hover{text-decoration:underline}
-.experience-project .study-area{display:inline-block;padding:.65rem 0;color:#40584a;font-size:.88rem;font-weight:700;text-decoration:none;text-underline-offset:4px}
-.experience-project .study-area:hover{text-decoration:underline}
+.study-overview .eyebrow{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:#777;margin:0 0 .75rem}.study-overview h4{font-size:1rem;font-weight:500;margin:1.4rem 0 .6rem}
 .experience-project summary:focus-visible{outline:3px solid #bd6e54;outline-offset:3px}
 .experience-project-content{padding:.7rem 0 1.4rem}
 .experience-project-content header{max-width:850px}

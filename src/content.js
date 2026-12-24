@@ -507,7 +507,14 @@ window.PROFILE = {
       date: "May 2026 – Present",
       description: "Contribute to collaborative research on settlement categories, geographic accessibility, and social interaction in Lower Fungom, Cameroon.",
       studyDetails: {
-        heading: "Previous Studies",
+        heading: "Study area and previous studies",
+        title: "Lower Fungom",
+        country: "Cameroon",
+        paragraphs: [
+          "Lower Fungom is a geographically isolated, culturally diverse rural region in Menchum Division, Northwest Cameroon, on the northwestern edge of the Cameroonian Grassfields. Covering about 240 km², its rugged hills generally range from 600 to 1,000 meters. A tropical monsoon climate, forest–savanna vegetation, a long rainy season, limited transport infrastructure, and footpaths shape accessibility and interaction between settlements.",
+          "The region comprises 13 traditionally independent village-chiefdoms. Linguistic classifications recognize eight languages, while residents traditionally associate each village with its own language. Widespread multilingualism is sustained through social relationships, mobility, marriage, and inter-village interaction.",
+          "This setting supports research on how geographic accessibility, community identity, and social interaction relate across space. Its mountainous terrain and uneven connections between settlements make it valuable for examining how physical distance, environmental constraints, and human mobility shape language use and social relationships."
+        ],
         papers: [
           { label: "What Is Your Primary Language?", href: "public/docs/research-assistant/What%20Is%20Your%20Primary%20Language.pdf" },
           { label: "Does Mobility Drive Language Use?", href: "public/docs/research-assistant/Does%20Mobility%20Drive%20Language%20Use.pdf" }
