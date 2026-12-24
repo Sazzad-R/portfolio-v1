@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Tract vacant-land share and median single-family assessed value</title>
+<desc id="chart-desc">Scatterplot of 88 Buffalo census tracts from Buffalo_Master.csv. Spearman rho equals minus 0.742.</desc>
+<rect width="1280" height="760" fill="#fff"/>
+<text x="130" y="52" fill="#253748" font-family="Arial,sans-serif" font-size="28" font-weight="700">Tract vacant-land share and single-family assessments</text>
+<text x="130" y="86" fill="#66747d" font-family="Arial,sans-serif" font-size="16">Buffalo_Master.csv · census tract summaries</text>
+<rect x="860" y="65" width="350" height="58" rx="4" fill="#f4f6f5" stroke="#d6dfdc"/>
+<text x="885" y="91" fill="#235a50" font-family="Arial,sans-serif" font-size="18" font-weight="700">Spearman ρ = −0.742</text>
+<text x="885" y="112" fill="#56645f" font-family="Arial,sans-serif" font-size="14">n = 88 census tracts</text>
+<line x1="130.0" y1="135" x2="130.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="130.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">0</text>
+<line x1="285.0" y1="135" x2="285.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="285.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">10</text>
+<line x1="440.0" y1="135" x2="440.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="440.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">20</text>
+<line x1="595.0" y1="135" x2="595.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="595.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">30</text>
+<line x1="750.0" y1="135" x2="750.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="750.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">40</text>
+<line x1="905.0" y1="135" x2="905.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="905.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">50</text>
+<line x1="1060.0" y1="135" x2="1060.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="1060.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">60</text>
+<line x1="1215.0" y1="135" x2="1215.0" y2="650" stroke="#e6eae8" stroke-width="1"/><text x="1215.0" y="678" text-anchor="middle" fill="#68747c" font-family="Arial,sans-serif" font-size="14">70</text>
+<line x1="130" y1="650.0" x2="1215" y2="650.0" stroke="#e6eae8" stroke-width="1"/><text x="114" y="655" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$0</text>
+<line x1="130" y1="581.3" x2="1215" y2="581.3" stroke="#e6eae8" stroke-width="1"/><text x="114" y="586.333333333333" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$100k</text>
+<line x1="130" y1="512.7" x2="1215" y2="512.7" stroke="#e6eae8" stroke-width="1"/><text x="114" y="517.666666666667" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$200k</text>
+<line x1="130" y1="444.0" x2="1215" y2="444.0" stroke="#e6eae8" stroke-width="1"/><text x="114" y="449" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$300k</text>
+<line x1="130" y1="375.3" x2="1215" y2="375.3" stroke="#e6eae8" stroke-width="1"/><text x="114" y="380.333333333333" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$400k</text>
+<line x1="130" y1="306.7" x2="1215" y2="306.7" stroke="#e6eae8" stroke-width="1"/><text x="114" y="311.666666666667" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$500k</text>
+<line x1="130" y1="238.0" x2="1215" y2="238.0" stroke="#e6eae8" stroke-width="1"/><text x="114" y="243" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$600k</text>
+<line x1="130" y1="169.3" x2="1215" y2="169.3" stroke="#e6eae8" stroke-width="1"/><text x="114" y="174.333333333333" text-anchor="end" fill="#68747c" font-family="Arial,sans-serif" font-size="14">$700k</text>
+<line x1="130" y1="650" x2="1215" y2="650" stroke="#66747d" stroke-width="1.5"/><line x1="130" y1="135" x2="130" y2="650" stroke="#66747d" stroke-width="1.5"/>
+<circle cx="184.6" cy="536.7" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005700 · Vacant_Percentage 3.52% · Median_Single_Family_Value 165000.0</title></circle>
+<circle cx="196.0" cy="517.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005600 · Vacant_Percentage 4.26% · Median_Single_Family_Value 193000.0</title></circle>
+<circle cx="174.5" cy="528.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005802 · Vacant_Percentage 2.87% · Median_Single_Family_Value 177000.0</title></circle>
+<circle cx="187.5" cy="473.2" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005100 · Vacant_Percentage 3.71% · Median_Single_Family_Value 257500.0</title></circle>
+<circle cx="390.2" cy="517.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029000110 · Vacant_Percentage 16.79% · Median_Single_Family_Value 193000.0</title></circle>
+<circle cx="278.0" cy="548.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005900 · Vacant_Percentage 9.55% · Median_Single_Family_Value 148000.0</title></circle>
+<circle cx="153.4" cy="506.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005000 · Vacant_Percentage 1.51% · Median_Single_Family_Value 209000.0</title></circle>
+<circle cx="209.2" cy="544.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005500 · Vacant_Percentage 5.11% · Median_Single_Family_Value 153000.0</title></circle>
+<circle cx="466.2" cy="563.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029000500 · Vacant_Percentage 21.69% · Median_Single_Family_Value 125500.0</title></circle>
+<circle cx="893.2" cy="579.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003501 · Vacant_Percentage 49.24% · Median_Single_Family_Value 102500.0</title></circle>
+<circle cx="455.2" cy="557.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029016300 · Vacant_Percentage 20.98% · Median_Single_Family_Value 135000.0</title></circle>
+<circle cx="688.2" cy="584.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003600 · Vacant_Percentage 36.01% · Median_Single_Family_Value 95000.0</title></circle>
+<circle cx="924.4" cy="584.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029016600 · Vacant_Percentage 51.25% · Median_Single_Family_Value 95000.0</title></circle>
+<circle cx="1068.8" cy="577.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002802 · Vacant_Percentage 60.57% · Median_Single_Family_Value 105000.0</title></circle>
+<circle cx="170.3" cy="390.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006501 · Vacant_Percentage 2.6% · Median_Single_Family_Value 377500.0</title></circle>
+<circle cx="691.9" cy="568.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003302 · Vacant_Percentage 36.25% · Median_Single_Family_Value 119000.0</title></circle>
+<circle cx="207.0" cy="563.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002300 · Vacant_Percentage 4.97% · Median_Single_Family_Value 126500.0</title></circle>
+<circle cx="224.6" cy="515.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029000200 · Vacant_Percentage 6.1% · Median_Single_Family_Value 196000.0</title></circle>
+<circle cx="283.9" cy="566.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003000 · Vacant_Percentage 9.93% · Median_Single_Family_Value 121000.0</title></circle>
+<circle cx="715.3" cy="502.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002502 · Vacant_Percentage 37.76% · Median_Single_Family_Value 215000.0</title></circle>
+<circle cx="613.1" cy="499.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001404 · Vacant_Percentage 31.17% · Median_Single_Family_Value 219000.0</title></circle>
+<circle cx="503.7" cy="586.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003400 · Vacant_Percentage 24.11% · Median_Single_Family_Value 93000.0</title></circle>
+<circle cx="228.7" cy="520.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001100 · Vacant_Percentage 6.37% · Median_Single_Family_Value 188000.0</title></circle>
+<circle cx="667.4" cy="574.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003502 · Vacant_Percentage 34.67% · Median_Single_Family_Value 110000.0</title></circle>
+<circle cx="355.4" cy="544.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029017100 · Vacant_Percentage 14.54% · Median_Single_Family_Value 153000.0</title></circle>
+<circle cx="635.9" cy="551.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029016400 · Vacant_Percentage 32.64% · Median_Single_Family_Value 144000.0</title></circle>
+<circle cx="277.3" cy="553.2" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004100 · Vacant_Percentage 9.5% · Median_Single_Family_Value 141000.0</title></circle>
+<circle cx="884.1" cy="575.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003100 · Vacant_Percentage 48.65% · Median_Single_Family_Value 108000.0</title></circle>
+<circle cx="819.6" cy="542.2" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029016802 · Vacant_Percentage 44.49% · Median_Single_Family_Value 157000.0</title></circle>
+<circle cx="316.2" cy="578.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003700 · Vacant_Percentage 12.01% · Median_Single_Family_Value 104000.0</title></circle>
+<circle cx="246.9" cy="399.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006601 · Vacant_Percentage 7.54% · Median_Single_Family_Value 365000.0</title></circle>
+<circle cx="952.7" cy="580.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002704 · Vacant_Percentage 53.08% · Median_Single_Family_Value 101000.0</title></circle>
+<circle cx="265.3" cy="443.0" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029007102 · Vacant_Percentage 8.73% · Median_Single_Family_Value 301500.0</title></circle>
+<circle cx="503.2" cy="562.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004003 · Vacant_Percentage 24.08% · Median_Single_Family_Value 128000.0</title></circle>
+<circle cx="193.2" cy="306.0" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029016900 · Vacant_Percentage 4.08% · Median_Single_Family_Value 501000.0</title></circle>
+<circle cx="223.6" cy="561.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004200 · Vacant_Percentage 6.04% · Median_Single_Family_Value 129000.0</title></circle>
+<circle cx="161.0" cy="173.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006302 · Vacant_Percentage 2.0% · Median_Single_Family_Value 694000.0</title></circle>
+<circle cx="996.5" cy="551.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001500 · Vacant_Percentage 55.9% · Median_Single_Family_Value 144000.0</title></circle>
+<circle cx="282.2" cy="471.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006904 · Vacant_Percentage 9.82% · Median_Single_Family_Value 260000.0</title></circle>
+<circle cx="819.8" cy="580.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002900 · Vacant_Percentage 44.5% · Median_Single_Family_Value 101000.0</title></circle>
+<circle cx="732.0" cy="603.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001601 · Vacant_Percentage 38.84% · Median_Single_Family_Value 68000.0</title></circle>
+<circle cx="145.8" cy="388.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004500 · Vacant_Percentage 1.02% · Median_Single_Family_Value 381000.0</title></circle>
+<circle cx="1113.2" cy="598.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001602 · Vacant_Percentage 63.43% · Median_Single_Family_Value 75000.0</title></circle>
+<circle cx="228.4" cy="534.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003301 · Vacant_Percentage 6.35% · Median_Single_Family_Value 168000.0</title></circle>
+<circle cx="431.0" cy="550.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004002 · Vacant_Percentage 19.42% · Median_Single_Family_Value 145000.0</title></circle>
+<circle cx="390.9" cy="566.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002400 · Vacant_Percentage 16.83% · Median_Single_Family_Value 121000.0</title></circle>
+<circle cx="785.5" cy="548.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029016801 · Vacant_Percentage 42.29% · Median_Single_Family_Value 147750.0</title></circle>
+<circle cx="165.0" cy="481.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029000800 · Vacant_Percentage 2.26% · Median_Single_Family_Value 246000.0</title></circle>
+<circle cx="203.6" cy="409.0" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006802 · Vacant_Percentage 4.75% · Median_Single_Family_Value 351000.0</title></circle>
+<circle cx="190.6" cy="536.2" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029016700 · Vacant_Percentage 3.91% · Median_Single_Family_Value 165800.0</title></circle>
+<circle cx="224.6" cy="467.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006903 · Vacant_Percentage 6.1% · Median_Single_Family_Value 266000.0</title></circle>
+<circle cx="150.9" cy="283.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006801 · Vacant_Percentage 1.35% · Median_Single_Family_Value 534000.0</title></circle>
+<circle cx="527.9" cy="507.2" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029007104 · Vacant_Percentage 25.67% · Median_Single_Family_Value 208000.0</title></circle>
+<circle cx="138.1" cy="273.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029007202 · Vacant_Percentage 0.52% · Median_Single_Family_Value 548500.0</title></circle>
+<circle cx="145.8" cy="469.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029000700 · Vacant_Percentage 1.02% · Median_Single_Family_Value 263000.0</title></circle>
+<circle cx="186.6" cy="389.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006701 · Vacant_Percentage 3.65% · Median_Single_Family_Value 379000.0</title></circle>
+<circle cx="161.8" cy="237.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006602 · Vacant_Percentage 2.05% · Median_Single_Family_Value 601000.0</title></circle>
+<circle cx="190.1" cy="573.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003800 · Vacant_Percentage 3.88% · Median_Single_Family_Value 111000.0</title></circle>
+<circle cx="267.8" cy="520.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029007000 · Vacant_Percentage 8.89% · Median_Single_Family_Value 188000.0</title></circle>
+<circle cx="143.6" cy="529.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004701 · Vacant_Percentage 0.88% · Median_Single_Family_Value 175000.0</title></circle>
+<circle cx="462.8" cy="580.0" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001700 · Vacant_Percentage 21.47% · Median_Single_Family_Value 102000.0</title></circle>
+<circle cx="178.7" cy="504.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001403 · Vacant_Percentage 3.14% · Median_Single_Family_Value 212000.0</title></circle>
+<circle cx="159.1" cy="481.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004702 · Vacant_Percentage 1.88% · Median_Single_Family_Value 245000.0</title></circle>
+<circle cx="227.2" cy="557.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029003901 · Vacant_Percentage 6.27% · Median_Single_Family_Value 135000.0</title></circle>
+<circle cx="967.3" cy="597.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002801 · Vacant_Percentage 54.02% · Median_Single_Family_Value 76000.0</title></circle>
+<circle cx="133.9" cy="403.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004800 · Vacant_Percentage 0.25% · Median_Single_Family_Value 359000.0</title></circle>
+<circle cx="179.9" cy="519.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005801 · Vacant_Percentage 3.22% · Median_Single_Family_Value 190000.0</title></circle>
+<circle cx="139.1" cy="444.7" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004902 · Vacant_Percentage 0.59% · Median_Single_Family_Value 299000.0</title></circle>
+<circle cx="157.0" cy="444.0" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004901 · Vacant_Percentage 1.74% · Median_Single_Family_Value 300000.0</title></circle>
+<circle cx="141.9" cy="281.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005400 · Vacant_Percentage 0.77% · Median_Single_Family_Value 536000.0</title></circle>
+<circle cx="200.5" cy="520.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001000 · Vacant_Percentage 4.55% · Median_Single_Family_Value 188000.0</title></circle>
+<circle cx="158.8" cy="210.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006702 · Vacant_Percentage 1.86% · Median_Single_Family_Value 640000.0</title></circle>
+<circle cx="202.9" cy="527.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029001900 · Vacant_Percentage 4.7% · Median_Single_Family_Value 178000.0</title></circle>
+<circle cx="176.3" cy="488.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029000600 · Vacant_Percentage 2.99% · Median_Single_Family_Value 235000.0</title></circle>
+<circle cx="155.7" cy="542.2" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004401 · Vacant_Percentage 1.66% · Median_Single_Family_Value 157000.0</title></circle>
+<circle cx="223.0" cy="556.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029017000 · Vacant_Percentage 6.0% · Median_Single_Family_Value 136000.0</title></circle>
+<circle cx="149.8" cy="401.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006301 · Vacant_Percentage 1.28% · Median_Single_Family_Value 362500.0</title></circle>
+<circle cx="343.4" cy="518.8" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006901 · Vacant_Percentage 13.77% · Median_Single_Family_Value 191000.0</title></circle>
+<circle cx="185.2" cy="548.4" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004300 · Vacant_Percentage 3.56% · Median_Single_Family_Value 148000.0</title></circle>
+<circle cx="271.4" cy="537.0" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029006100 · Vacant_Percentage 9.12% · Median_Single_Family_Value 164500.0</title></circle>
+<circle cx="172.5" cy="498.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004601 · Vacant_Percentage 2.74% · Median_Single_Family_Value 220000.0</title></circle>
+<circle cx="145.3" cy="348.6" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005201 · Vacant_Percentage 0.99% · Median_Single_Family_Value 439000.0</title></circle>
+<circle cx="134.5" cy="490.0" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029000900 · Vacant_Percentage 0.29% · Median_Single_Family_Value 233000.0</title></circle>
+<circle cx="217.3" cy="496.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005202 · Vacant_Percentage 5.63% · Median_Single_Family_Value 223000.0</title></circle>
+<circle cx="733.9" cy="585.9" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029002703 · Vacant_Percentage 38.96% · Median_Single_Family_Value 93400.0</title></circle>
+<circle cx="341.7" cy="505.5" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029007103 · Vacant_Percentage 13.66% · Median_Single_Family_Value 210500.0</title></circle>
+<circle cx="152.3" cy="540.1" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029004402 · Vacant_Percentage 1.44% · Median_Single_Family_Value 160000.0</title></circle>
+<circle cx="145.8" cy="361.3" r="5" fill="#347c78" fill-opacity="0.78" stroke="#fff" stroke-width="1"><title>Census tract 36029005300 · Vacant_Percentage 1.02% · Median_Single_Family_Value 420500.0</title></circle>
+<text x="672" y="720" text-anchor="middle" fill="#34424a" font-family="Arial,sans-serif" font-size="17">Vacant_Percentage (%)</text>
+<text x="34" y="390" text-anchor="middle" transform="rotate(-90 34 390)" fill="#34424a" font-family="Arial,sans-serif" font-size="17">Median_Single_Family_Value ($)</text>
+</svg>
