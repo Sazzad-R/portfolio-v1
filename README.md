@@ -25,9 +25,18 @@ The `research-materials/` directory contains internal research notes and source 
 
 ## Check and build before sharing
 
-Run `Build.cmd` from this folder. It creates a clean `dist/` directory containing the website and public assets only. Open `dist/index.html` for a local check, or serve `dist/` using `py -m http.server 8000` from inside that folder. Confirm the main navigation, research filters, project pages, CV, and images before publishing.
+To preview the Vercel build locally, run the following from the repository root in Git Bash with an empty or absent `dist/` directory.
+
+```sh
+mkdir -p dist && cp -R index.html styles.css src public dist/
+py -m http.server 8000 --directory dist
+```
+
+Visit `http://localhost:8000/` to check the navigation, project pages, CV, and images.
 
 ## Publish online
+
+On Vercel, import the repository with the root directory set to `./` and the framework preset set to Other. Leave build and output overrides disabled. `vercel.json` copies the site into `dist/` with `index.html` at the top level and preserves the `public/` paths used by the site.
 
 This is a static site and can be hosted on GitHub Pages or another static host. Publish the contents of `dist/` as the site root. All internal page navigation uses hash routes (for example, `#/research` and `#/project/buffalo-residential-vacancy`), so no server-side router configuration is required. Use a production domain only after one has been selected.
 
@@ -37,5 +46,4 @@ This is a static site and can be hosted on GitHub Pages or another static host. 
 - `src/` — portfolio content and rendering logic.
 - `public/` — published images, maps, PDFs, and favicon.
 - `research-materials/` — internal source notes and research documents, kept out of generated website output.
-- `Build.cmd` — builds the deployable static site.
-- `Preview.ps1` — opens the homepage in the default browser.
+- `vercel.json` — configures the static build and output directory.
