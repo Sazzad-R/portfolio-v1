@@ -2,6 +2,7 @@
 window.PROFILE = {
   name: "Sazzad Hossain",
   location: "Buffalo, New York",
+  linkedin: "https://www.linkedin.com/in/sazzad-hossain-01a712b5",
   emails: ["sh278@buffalo.edu", "sazzad.raju94@gmail.com"],
   profileImage: "public/assets/profile/profilpic.jpeg",
   affiliation: "Graduate Student in Geographical Information Science · University at Buffalo, SUNY",
